@@ -1,0 +1,12 @@
+services:
+  mcp-notion-bridge:
+    image: mcp-notion-bridge:latest
+    build: .
+    container_name: mcp-notion-bridge
+    restart: always
+    environment:
+      INTERNAL_INTEGRATION_TOKEN: "${INTERNAL_INTEGRATION_TOKEN}"
+      PORT: "8001"
+    ports:
+      - "8001:8001"
+
